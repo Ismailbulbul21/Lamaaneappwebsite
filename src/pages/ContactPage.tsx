@@ -1,8 +1,10 @@
+import { Link } from 'react-router-dom'
 import {
   APP_STORE_LISTING_URL,
   PLAY_STORE_LISTING_URL,
   SITE_NAME,
   SUPPORT_EMAIL,
+  childSafetyStandardsUrl,
 } from '../config/site'
 import { DocPage } from '../components/DocPage'
 import { PolicySection } from '../components/PolicySection'
@@ -24,6 +26,24 @@ export function ContactPage() {
         <p>
           TODO: Replace the placeholder address with your production support
           inbox before publishing.
+        </p>
+      </PolicySection>
+
+      <PolicySection id="child-safety" title="Child safety and CSAE reports">
+        <p>
+          Some app stores require a published <strong>safety standards URL</strong>{' '}
+          for child safety (including standards against child sexual abuse and
+          exploitation). Ours is hosted here:
+        </p>
+        <p>
+          <Link to="/child-safety">Child safety standards (CSAE)</Link>
+          <span className="block break-all pt-1 text-xs font-mono text-violet-950/90">
+            {childSafetyStandardsUrl()}
+          </span>
+        </p>
+        <p>
+          For urgent safety matters, use the reporting contact shown on that page
+          (and include only lawful, non-sensitive identifiers in email).
         </p>
       </PolicySection>
 

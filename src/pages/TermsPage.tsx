@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import {
+  CHILD_SAFETY_PATH,
   GOVERNING_LAW_JURISDICTION,
   LEGAL_ENTITY,
   SITE_NAME,
@@ -93,6 +94,12 @@ export function TermsPage() {
             public broadcast channel.
           </li>
         </ul>
+        <p>
+          Our published{' '}
+          <Link to={CHILD_SAFETY_PATH}>child safety standards (CSAE)</Link> describe
+          additional prohibitions, reporting expectations, and contact paths for
+          child safety concerns.
+        </p>
         <p>
           We may suspend or terminate accounts that violate these rules or
           present safety risk, subject to applicable law.

@@ -38,6 +38,9 @@ export function SiteFooter() {
             <Link className={footerLink} to="/terms">
               Terms of Service
             </Link>
+            <Link className={footerLink} to="/child-safety">
+              Child safety standards (CSAE)
+            </Link>
             <Link className={footerLink} to="/data-deletion">
               Account & data deletion
             </Link>

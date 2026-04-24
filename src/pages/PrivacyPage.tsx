@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import {
+  CHILD_SAFETY_PATH,
   LEGAL_ENTITY,
   SITE_NAME,
   SUPPORT_EMAIL,
@@ -210,7 +211,7 @@ export function PrivacyPage() {
       <PolicySection id="retention" title="Retention">
         <p>
           We retain information for as long as needed to provide the service,
-          comply with law, resolve disputes, and           enforce our agreements. When you
+          comply with law, resolve disputes, and enforce our agreements. When you
           disconnect a partner or delete your account, deletion or archival
           behavior may vary by record type and technical constraints; see our{' '}
           <Link to="/data-deletion">data deletion page</Link> for practical
@@ -246,6 +247,12 @@ export function PrivacyPage() {
           If you are between 13 and the age of majority where you live, you
           should use {SITE_NAME} only with a parent or guardian’s involvement where
           required by local law.
+        </p>
+        <p>
+          For externally published standards against child sexual abuse and
+          exploitation (CSAE), including reporting contact for app store child
+          safety policies, see our{' '}
+          <Link to={CHILD_SAFETY_PATH}>Child safety standards</Link> page.
         </p>
       </PolicySection>
 

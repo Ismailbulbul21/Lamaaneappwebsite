@@ -1,5 +1,9 @@
 import { Link } from 'react-router-dom'
-import { DEFAULT_META_DESCRIPTION, SITE_NAME } from '../config/site'
+import {
+  CHILD_SAFETY_PATH,
+  DEFAULT_META_DESCRIPTION,
+  SITE_NAME,
+} from '../config/site'
 import { PageMeta } from '../components/PageMeta'
 
 const cardClass =
@@ -37,7 +41,15 @@ export function HomePage() {
             account and data deletion
           </span>
           , and how to <span className="text-[var(--color-ink)]">contact</span>{' '}
-          the team.
+          the team. We also publish{' '}
+          <Link
+            to={CHILD_SAFETY_PATH}
+            className="font-medium text-violet-900 underline-offset-4"
+          >
+            child safety standards
+          </Link>{' '}
+          (including our position on child sexual abuse and exploitation) for app
+          store child safety policies.
         </p>
 
         <section
@@ -96,6 +108,18 @@ export function HomePage() {
                 <span className="mt-2 block text-sm leading-relaxed text-[var(--color-muted)]">
                   How to reach us with privacy questions, deletion help, or
                   general support.
+                </span>
+              </Link>
+            </li>
+            <li className="sm:col-span-2">
+              <Link to={CHILD_SAFETY_PATH} className={cardClass}>
+                <span className="block text-sm font-semibold text-violet-900">
+                  Child safety standards (CSAE)
+                </span>
+                <span className="mt-2 block text-sm leading-relaxed text-[var(--color-muted)]">
+                  Published standards against child sexual abuse and exploitation,
+                  reporting contact, and how we respond—use this URL where app
+                  stores ask for a safety standards link.
                 </span>
               </Link>
             </li>

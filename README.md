@@ -1,6 +1,6 @@
 # Lamaane — Legal & policies site
 
-Static, production-ready marketing site for **Lamaane** app store disclosures: Privacy Policy, Terms of Service, account and data deletion guidance, and contact information.
+Static, production-ready marketing site for **Lamaane** app store disclosures: Privacy Policy, Terms of Service, **child safety standards (CSAE)** at `/child-safety`, account and data deletion guidance, and contact information.
 
 ## Stack
 

@@ -38,6 +38,9 @@ export function SiteHeader() {
           <NavLink to="/terms" className={navClass}>
             Terms
           </NavLink>
+          <NavLink to="/child-safety" className={navClass}>
+            Child safety
+          </NavLink>
           <NavLink to="/data-deletion" className={navClass}>
             Data deletion
           </NavLink>

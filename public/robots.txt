@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# TODO: After you deploy, set Sitemap to your canonical domain, e.g.
+# Sitemap: https://legal.lamaane.app/sitemap.xml
+Sitemap: https://TODO-legal-site-url.example/sitemap.xml

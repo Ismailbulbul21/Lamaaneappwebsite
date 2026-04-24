@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --color-surface: #fdf8fa;
+  --color-ink: #2d2438;
+  --color-muted: #5c5366;
+  --color-accent: #7c3aed;
+  --color-accent-soft: #ede9fe;
+  --color-rose-soft: #fff1f2;
+  --color-peach: #ffedd5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[var(--color-surface)] text-[var(--color-ink)] antialiased;
+    font-family: var(--font-sans);
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-violet-600;
+  }
+
+  a {
+    @apply text-violet-800 underline-offset-4 decoration-violet-300/80 transition-colors hover:text-violet-950 hover:decoration-violet-500;
+  }
+}

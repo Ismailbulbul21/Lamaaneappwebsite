@@ -4,7 +4,6 @@ import {
   LEGAL_ENTITY,
   SITE_NAME,
   SUPPORT_EMAIL,
-  childSafetyStandardsUrl,
 } from '../config/site'
 import { DocPage } from '../components/DocPage'
 import { PolicySection } from '../components/PolicySection'
@@ -21,8 +20,6 @@ const toc = [
 ]
 
 export function ChildSafetyPage() {
-  const standardsUrl = childSafetyStandardsUrl()
-
   return (
     <DocPage
       metaTitle="Child safety standards"
@@ -31,23 +28,6 @@ export function ChildSafetyPage() {
       h1="Child safety standards"
       intro={`This page is ${SITE_NAME}'s externally published standards against child sexual abuse and exploitation (CSAE). It exists to support app store child safety requirements (including policies that apply to apps in social or dating-related categories) and to make reporting paths clear to users and platforms.`}
     >
-      <div className="rounded-2xl border border-amber-100/90 bg-amber-50/50 p-5 text-sm leading-relaxed text-[var(--color-muted)]">
-        <p className="font-semibold text-[var(--color-ink)]">
-          Safety standards URL (for store consoles)
-        </p>
-        <p className="mt-2">
-          After you deploy, use your production domain. The canonical page URL is:
-        </p>
-        <p className="mt-2 break-all font-mono text-xs text-violet-950 sm:text-sm">
-          {standardsUrl}
-        </p>
-        <p className="mt-2 text-xs">
-          TODO: Set <code className="rounded bg-white/80 px-1 py-0.5">VITE_SITE_URL</code> in{' '}
-          <code className="rounded bg-white/80 px-1 py-0.5">.env</code> so this matches your live
-          site exactly.
-        </p>
-      </div>
-
       <nav
         aria-label="On this page"
         className="rounded-2xl border border-violet-100/90 bg-violet-50/40 p-5"
@@ -153,11 +133,6 @@ export function ChildSafetyPage() {
           <strong>
             <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
           </strong>
-        </p>
-        <p>
-          TODO: If your team uses a dedicated safety or abuse inbox, replace the
-          address above in <code className="rounded bg-violet-50 px-1 py-0.5 text-[var(--color-ink)]">src/config/site.ts</code> or add a separate constant and
-          surface it here.
         </p>
         <p>
           Include (where safe and lawful to do so): the nature of the concern,

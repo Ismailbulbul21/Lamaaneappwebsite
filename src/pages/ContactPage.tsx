@@ -23,10 +23,6 @@ export function ContactPage() {
           Primary contact:{' '}
           <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
         </p>
-        <p>
-          TODO: Replace the placeholder address with your production support
-          inbox before publishing.
-        </p>
       </PolicySection>
 
       <PolicySection id="child-safety" title="Child safety and CSAE reports">

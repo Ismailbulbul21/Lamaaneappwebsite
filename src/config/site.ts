@@ -21,8 +21,8 @@ export function childSafetyStandardsUrl(): string {
 export const LAST_UPDATED_ISO = '2026-04-24'
 export const LAST_UPDATED_DISPLAY = '24 April 2026'
 
-/** TODO: Replace with your real support inbox. */
-export const SUPPORT_EMAIL = 'TODO:support@yourdomain.com'
+/** Primary support, privacy, deletion, and CSAE/safety reports. */
+export const SUPPORT_EMAIL = 'ismailbulbul381@gmail.com'
 
 /** TODO: Legal name of the publisher (company or individual). */
 export const LEGAL_ENTITY = 'TODO: Legal name of the publisher / company'
